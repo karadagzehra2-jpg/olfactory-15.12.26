@@ -4,7 +4,7 @@ Zehra Karadağ · Istanbul Bilgi University · Experimental Workshop
 
 The scents of eight plants in front of the Gastronomy building, mapped through a perception survey onto the real santralistanbul campus model. Each scent becomes an enterable molecule room built from its molecular skeleton (ring · chain · bridge) and the perception answers, reached through the scent's own currents. Bilingual (TR / EN).
 
-**Live page:** https://karadagzehra2-jpg.github.io/olfactory-systems/
+**Live page:** https://karadagzehra2-jpg.github.io/olfactory-15.12.26/
 
 ## The experience
 The link opens straight into the space: an abstract santralistanbul (the real campus model as a point cloud) in front of the Gastronomy building. The research presentation is one button away (*Open presentation*).
